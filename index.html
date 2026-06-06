@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elara — Premium Business Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav id="mainNav">
+  <a href="#" class="nav-logo">
+    <div class="logo-mark"></div>
+    Elara
+  </a>
+  <ul class="nav-links">
+    <li><a href="#features">Features</a></li>
+    <li><a href="#how">How It Works</a></li>
+    <li><a href="#testimonials">Testimonials</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="btn-nav-ghost">Sign In</button>
+    <button class="btn-nav-solid">Start Free Trial</button>
+  </div>
+  <button class="hamburger" id="hamburgerBtn" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-nav-close" id="mobileNavClose">✕</button>
+  <a href="#features" class="mob-link">Features</a>
+  <a href="#how" class="mob-link">How It Works</a>
+  <a href="#testimonials" class="mob-link">Testimonials</a>
+  <a href="#pricing" class="mob-link">Pricing</a>
+</div>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-eyebrow">
+      <div class="eyebrow-line"></div>
+      <span class="eyebrow-text">Trusted by 40,000+ businesses</span>
+    </div>
+
+    <h1>
+      Where Business<br>
+      Meets <em>Brilliant</em><br>
+      Strategy
+    </h1>
+
+    <p class="hero-desc">
+      Elara gives modern teams the analytics, automation, and insights they need to make faster decisions and grow with confidence.
+    </p>
+
+    <div class="hero-cta-row">
+      <a href="#" class="btn-primary">
+        Get Started Free
+        <span class="arrow">→</span>
+      </a>
+      <a href="#" class="btn-secondary">
+        <span class="play-icon">
+          <svg width="12" height="13" viewBox="0 0 12 13" fill="currentColor"><path d="M2 2l8 4.5L2 11V2z"/></svg>
+        </span>
+        Watch Demo
+      </a>
+    </div>
+
+    <div class="hero-trust">
+      <div class="trust-avatars">
+        <img class="trust-avatar" src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=72&h=72&fit=crop&crop=face" alt="User">
+        <img class="trust-avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=72&h=72&fit=crop&crop=face" alt="User">
+        <img class="trust-avatar" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=72&h=72&fit=crop&crop=face" alt="User">
+        <img class="trust-avatar" src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=72&h=72&fit=crop&crop=face" alt="User">
+      </div>
+      <p class="trust-text"><strong>4.9/5</strong> from 2,800+ reviews</p>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="hero-right-bg"></div>
+
+    <!-- Big hero background image -->
+    <div class="hero-img-overlay">
+      <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&h=700&fit=crop" alt="Analytics dashboard" class="hero-bg-img">
+    </div>
+
+    <div class="float-badge float-badge-1">
+      <div class="fb-num">98%</div>
+      <div class="fb-label">Client retention</div>
+    </div>
+
+    <div class="hero-card-stack">
+      <div class="h-card">
+        <div class="h-card-label">Monthly Revenue</div>
+        <div class="h-card-value">$284K</div>
+        <div class="h-card-sub">↑ 24.5% from last month</div>
+        <div class="h-card-row">
+          <div class="h-bar-wrap">
+            <div class="h-bar-label">Product A</div>
+            <div class="h-bar-track"><div class="h-bar-fill b1"></div></div>
+          </div>
+          <div class="h-bar-wrap">
+            <div class="h-bar-label">Product B</div>
+            <div class="h-bar-track"><div class="h-bar-fill b2"></div></div>
+          </div>
+          <div class="h-bar-wrap">
+            <div class="h-bar-label">Services</div>
+            <div class="h-bar-track"><div class="h-bar-fill b3"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="h-card">
+        <div class="h-card-label">Active Users Today</div>
+        <div class="h-card-value">12,480</div>
+        <div class="h-card-sub">Peak: 3:00 PM EST — 1,842 concurrent</div>
+      </div>
+    </div>
+
+    <div class="float-badge float-badge-2">
+      <div class="fb-num">2.1s</div>
+      <div class="fb-label">Avg. load time</div>
+    </div>
+
+    <div class="hero-dots">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span class="marquee-item">Real-time Analytics</span>
+    <span class="marquee-item">Smart Automation</span>
+    <span class="marquee-item">Enterprise Security</span>
+    <span class="marquee-item">Global CDN</span>
+    <span class="marquee-item">Team Collaboration</span>
+    <span class="marquee-item">Custom Integrations</span>
+    <span class="marquee-item">AI-Powered Insights</span>
+    <span class="marquee-item">Scalable Infrastructure</span>
+    <span class="marquee-item">Real-time Analytics</span>
+    <span class="marquee-item">Smart Automation</span>
+    <span class="marquee-item">Enterprise Security</span>
+    <span class="marquee-item">Global CDN</span>
+    <span class="marquee-item">Team Collaboration</span>
+    <span class="marquee-item">Custom Integrations</span>
+    <span class="marquee-item">AI-Powered Insights</span>
+    <span class="marquee-item">Scalable Infrastructure</span>
+  </div>
+</div>
+
+<!-- ============ FEATURES ============ -->
+<section class="section" id="features">
+  <div class="container">
+    <div class="features-header reveal">
+      <div>
+        <div class="section-tag">Core Features</div>
+        <h2 class="section-title">Everything you need to move faster</h2>
+      </div>
+      <p class="section-sub">Built for growing teams who can't afford to slow down. Every feature earns its place.</p>
+    </div>
+
+    <div class="features-grid">
+      <div class="feat-card reveal reveal-delay-1">
+        <div class="feat-num">01</div>
+        <div class="feat-img-wrap">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=200&fit=crop" alt="Analytics" class="feat-img">
+        </div>
+        <div class="feat-icon">📊</div>
+        <h3>Live Analytics Dashboard</h3>
+        <p>Monitor every metric that matters in real time. Custom KPIs, drill-down reports, and automated alerts — no SQL required.</p>
+      </div>
+      <div class="feat-card reveal reveal-delay-2">
+        <div class="feat-num">02</div>
+        <div class="feat-img-wrap">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=400&h=200&fit=crop" alt="Automation" class="feat-img">
+        </div>
+        <div class="feat-icon">⚡</div>
+        <h3>Workflow Automation</h3>
+        <p>Eliminate repetitive tasks with smart triggers. Connect your tools and let Elara do the heavy lifting across your entire stack.</p>
+      </div>
+      <div class="feat-card reveal reveal-delay-3">
+        <div class="feat-num">03</div>
+        <div class="feat-img-wrap">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=400&h=200&fit=crop" alt="Team" class="feat-img">
+        </div>
+        <div class="feat-icon">🤝</div>
+        <h3>Team Collaboration</h3>
+        <p>Real-time co-editing, comment threads, and role-based permissions. Keep your team aligned without endless meetings.</p>
+      </div>
+      <div class="feat-card reveal reveal-delay-1">
+        <div class="feat-num">04</div>
+        <div class="feat-img-wrap">
+          <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=400&h=200&fit=crop" alt="Security" class="feat-img">
+        </div>
+        <div class="feat-icon">🛡️</div>
+        <h3>Enterprise-grade Security</h3>
+        <p>SOC 2 Type II certified. End-to-end encryption, SSO, MFA, and audit logs included on every plan — not just Enterprise.</p>
+      </div>
+      <div class="feat-card reveal reveal-delay-2">
+        <div class="feat-num">05</div>
+        <div class="feat-img-wrap">
+          <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400&h=200&fit=crop" alt="Integrations" class="feat-img">
+        </div>
+        <div class="feat-icon">🔌</div>
+        <h3>300+ Integrations</h3>
+        <p>Seamlessly connect Salesforce, HubSpot, Stripe, GitHub, and hundreds more via native connectors or our open REST API.</p>
+      </div>
+      <div class="feat-card reveal reveal-delay-3">
+        <div class="feat-num">06</div>
+        <div class="feat-img-wrap">
+          <img src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=400&h=200&fit=crop" alt="AI" class="feat-img">
+        </div>
+        <div class="feat-icon">🧠</div>
+        <h3>AI-Powered Forecasting</h3>
+        <p>Predictive models surface trends before they happen. Get actionable recommendations based on your own historical data.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATS BAND ============ -->
+<div class="stats-band">
+  <div class="stats-inner">
+    <div class="stat-item reveal">
+      <div class="stat-value">40<span>K+</span></div>
+      <div class="stat-label">Active Teams</div>
+    </div>
+    <div class="stat-item reveal reveal-delay-1">
+      <div class="stat-value">99<span>.9%</span></div>
+      <div class="stat-label">Uptime SLA</div>
+    </div>
+    <div class="stat-item reveal reveal-delay-2">
+      <div class="stat-value">$<span>2.4B</span></div>
+      <div class="stat-label">Revenue Tracked</div>
+    </div>
+    <div class="stat-item reveal reveal-delay-3">
+      <div class="stat-value">4.9<span>★</span></div>
+      <div class="stat-label">Average Rating</div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ SHOWCASE SECTION (NEW) ============ -->
+<section class="section showcase-section">
+  <div class="container">
+    <div class="showcase-inner">
+      <div class="showcase-text reveal">
+        <div class="section-tag">Platform Preview</div>
+        <h2 class="section-title">A workspace built for clarity</h2>
+        <p class="section-sub">Every pixel of Elara is designed to reduce cognitive load and surface the information you actually need — when you need it.</p>
+        <ul class="showcase-list">
+          <li><span class="sc-check">✓</span> Customizable drag-and-drop dashboards</li>
+          <li><span class="sc-check">✓</span> Dark & light mode with system sync</li>
+          <li><span class="sc-check">✓</span> Granular notification controls</li>
+          <li><span class="sc-check">✓</span> One-click data export to CSV or PDF</li>
+        </ul>
+        <a href="#" class="btn-primary" style="margin-top:2rem; display:inline-flex;">
+          Explore the Platform <span class="arrow">→</span>
+        </a>
+      </div>
+      <div class="showcase-media reveal reveal-delay-2">
+        <div class="showcase-img-main">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=700&h=480&fit=crop" alt="Platform dashboard screenshot">
+        </div>
+        <div class="showcase-img-thumb">
+          <img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=300&h=200&fit=crop" alt="Mobile view">
+          <div class="thumb-label">Mobile-ready</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="section section-alt" id="how">
+  <div class="container">
+    <div style="text-align:center;" class="reveal">
+      <div class="section-tag" style="justify-content:center;">How It Works</div>
+      <h2 class="section-title" style="margin:0 auto;">Up and running in three steps</h2>
+      <p class="section-sub" style="margin:1rem auto 0;">No engineers required. No lengthy onboarding. Just results.</p>
+    </div>
+
+    <div class="steps-grid">
+      <div class="step reveal reveal-delay-1">
+        <div class="step-img-wrap">
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=300&h=200&fit=crop" alt="Connect data">
+        </div>
+        <div class="step-circle step-circle-filled">1</div>
+        <h3>Connect Your Data</h3>
+        <p>Link your existing tools in minutes using our one-click connectors. Elara securely pulls in everything you need.</p>
+      </div>
+      <div class="step reveal reveal-delay-2">
+        <div class="step-img-wrap">
+          <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?w=300&h=200&fit=crop" alt="Customize workspace">
+        </div>
+        <div class="step-circle step-circle-navy">2</div>
+        <h3>Customize Your Workspace</h3>
+        <p>Build dashboards and automations tailored to your team's workflow — no templates, no limits, no code.</p>
+      </div>
+      <div class="step reveal reveal-delay-3">
+        <div class="step-img-wrap">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=200&fit=crop" alt="Grow with confidence">
+        </div>
+        <div class="step-circle step-circle-outline">3</div>
+        <h3>Grow With Confidence</h3>
+        <p>Act on AI-powered insights in real time. Make data-driven decisions that move your business forward, every single day.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="section" id="testimonials">
+  <div class="container">
+    <div class="reveal" style="text-align:center; margin-bottom:0;">
+      <div class="section-tag" style="justify-content:center;">Testimonials</div>
+      <h2 class="section-title" style="margin:0 auto;">Trusted by teams who demand the best</h2>
+    </div>
+
+    <div class="testimonials-grid">
+      <div class="tcard reveal reveal-delay-1">
+        <span class="quote-mark">"</span>
+        <p class="tcard-text">Elara replaced four separate tools for us. Our ops team saves 12+ hours a week and we finally have one source of truth for all our data.</p>
+        <div class="tcard-author">
+          <img class="tcard-avatar" src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=88&h=88&fit=crop&crop=face" alt="Rachel Park">
+          <div>
+            <div class="tcard-name">Rachel Park</div>
+            <div class="tcard-role">COO, Meridian Health</div>
+          </div>
+          <div class="tcard-stars">★★★★★</div>
+        </div>
+      </div>
+
+      <div class="tcard featured reveal reveal-delay-2">
+        <span class="quote-mark">"</span>
+        <p class="tcard-text">The forecasting alone paid for our annual subscription within the first month. We predicted a supply chain issue three weeks out and saved $200K.</p>
+        <div class="tcard-author">
+          <img class="tcard-avatar" src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=88&h=88&fit=crop&crop=face" alt="James Wu">
+          <div>
+            <div class="tcard-name">James Wu</div>
+            <div class="tcard-role">CEO, Praxis Logistics</div>
+          </div>
+          <div class="tcard-stars" style="color:var(--gold-light);">★★★★★</div>
+        </div>
+      </div>
+
+      <div class="tcard reveal reveal-delay-3">
+        <span class="quote-mark">"</span>
+        <p class="tcard-text">Onboarding was genuinely painless — the whole team was up and running in an afternoon. The support team is exceptional, too.</p>
+        <div class="tcard-author">
+          <img class="tcard-avatar" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=88&h=88&fit=crop&crop=face" alt="Nina Marsh">
+          <div>
+            <div class="tcard-name">Nina Marsh</div>
+            <div class="tcard-role">Head of Product, Lunara</div>
+          </div>
+          <div class="tcard-stars">★★★★★</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Company logos strip -->
+    <div class="logos-strip reveal">
+      <p class="logos-label">Trusted at companies you know</p>
+      <div class="logos-row">
+        <div class="logo-chip">Accenture</div>
+        <div class="logo-chip">Stripe</div>
+        <div class="logo-chip">Shopify</div>
+        <div class="logo-chip">Notion</div>
+        <div class="logo-chip">Figma</div>
+        <div class="logo-chip">Linear</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRICING ============ -->
+<section class="section section-alt" id="pricing">
+  <div class="container">
+    <div style="text-align:center;" class="reveal">
+      <div class="section-tag" style="justify-content:center;">Pricing</div>
+      <h2 class="section-title" style="margin:0 auto;">Honest pricing. No surprises.</h2>
+      <p class="section-sub" style="margin:1rem auto 0;">All plans include a 14-day free trial. No credit card required.</p>
+      <div class="pricing-toggle">
+        <button class="toggle-btn active" id="toggleMonthly">Monthly</button>
+        <button class="toggle-btn" id="toggleAnnual">Annual <span style="color:var(--gold);font-size:0.75rem;margin-left:4px;">Save 20%</span></button>
+      </div>
+    </div>
+
+    <div class="pricing-grid">
+      <div class="p-card reveal reveal-delay-1">
+        <div class="p-plan">Starter</div>
+        <div class="p-price"><sup>$</sup><span class="price-val" data-monthly="0" data-annual="0">0</span></div>
+        <div class="p-period">Free forever · Up to 3 users</div>
+        <div class="p-divider"></div>
+        <ul class="p-features">
+          <li><span class="check">✓</span> 5 projects</li>
+          <li><span class="check">✓</span> Basic analytics</li>
+          <li><span class="check">✓</span> Community support</li>
+          <li><span class="check">✓</span> 5 GB storage</li>
+          <li><span class="dash">—</span> Custom domains</li>
+          <li><span class="dash">—</span> AI forecasting</li>
+        </ul>
+        <a href="#" class="btn-plan btn-plan-outline">Get Started Free</a>
+      </div>
+
+      <div class="p-card highlight reveal reveal-delay-2">
+        <div class="p-badge">Most Popular</div>
+        <div class="p-plan">Professional</div>
+        <div class="p-price"><sup>$</sup><span class="price-val" data-monthly="49" data-annual="39">49</span></div>
+        <div class="p-period">per seat / month · Up to 25 users</div>
+        <div class="p-divider"></div>
+        <ul class="p-features">
+          <li><span class="check">✓</span> Unlimited projects</li>
+          <li><span class="check">✓</span> Advanced analytics</li>
+          <li><span class="check">✓</span> Priority support</li>
+          <li><span class="check">✓</span> 100 GB storage</li>
+          <li><span class="check">✓</span> Custom domains</li>
+          <li><span class="check">✓</span> AI forecasting</li>
+        </ul>
+        <a href="#" class="btn-plan btn-plan-gold">Start Free Trial →</a>
+      </div>
+
+      <div class="p-card reveal reveal-delay-3">
+        <div class="p-plan">Enterprise</div>
+        <div class="p-price" style="font-size:2.2rem;">Custom</div>
+        <div class="p-period">Volume pricing · Unlimited users</div>
+        <div class="p-divider"></div>
+        <ul class="p-features">
+          <li><span class="check">✓</span> Everything in Pro</li>
+          <li><span class="check">✓</span> Dedicated infrastructure</li>
+          <li><span class="check">✓</span> 99.99% SLA</li>
+          <li><span class="check">✓</span> Unlimited storage</li>
+          <li><span class="check">✓</span> SSO & audit logs</li>
+          <li><span class="check">✓</span> Dedicated CSM</li>
+        </ul>
+        <a href="#" class="btn-plan btn-plan-outline">Talk to Sales →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TEAM SECTION (NEW) ============ -->
+<section class="section team-section">
+  <div class="container">
+    <div style="text-align:center;" class="reveal">
+      <div class="section-tag" style="justify-content:center;">Our Team</div>
+      <h2 class="section-title" style="margin:0 auto;">Built by people who've been in your shoes</h2>
+      <p class="section-sub" style="margin:1rem auto 0;">Former operators, engineers, and designers who built Elara to solve their own pain.</p>
+    </div>
+    <div class="team-grid">
+      <div class="team-card reveal reveal-delay-1">
+        <div class="team-img-wrap">
+          <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=300&h=320&fit=crop&crop=face" alt="CEO">
+        </div>
+        <div class="team-info">
+          <div class="team-name">Marcus Chen</div>
+          <div class="team-role">Co-founder & CEO</div>
+        </div>
+      </div>
+      <div class="team-card reveal reveal-delay-2">
+        <div class="team-img-wrap">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=300&h=320&fit=crop&crop=face" alt="CTO">
+        </div>
+        <div class="team-info">
+          <div class="team-name">Sophia Reyes</div>
+          <div class="team-role">Co-founder & CTO</div>
+        </div>
+      </div>
+      <div class="team-card reveal reveal-delay-3">
+        <div class="team-img-wrap">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=300&h=320&fit=crop&crop=face" alt="CPO">
+        </div>
+        <div class="team-info">
+          <div class="team-name">Daniel Osei</div>
+          <div class="team-role">Chief Product Officer</div>
+        </div>
+      </div>
+      <div class="team-card reveal reveal-delay-1">
+        <div class="team-img-wrap">
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=300&h=320&fit=crop&crop=face" alt="Head of Design">
+        </div>
+        <div class="team-info">
+          <div class="team-name">Aisha Patel</div>
+          <div class="team-role">Head of Design</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA BAND ============ -->
+<section class="cta-band">
+  <div class="cta-band-bg-img">
+    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=1400&h=600&fit=crop" alt="Office">
+  </div>
+  <div class="container">
+    <h2 class="reveal">Ready to make <em>smarter</em><br>decisions, faster?</h2>
+    <p class="reveal reveal-delay-1">Join 40,000+ teams who've replaced guesswork with clarity. Start your free trial today — no card needed.</p>
+    <div class="cta-row reveal reveal-delay-2">
+      <a href="#" class="btn-cta-gold">Start for Free <span>→</span></a>
+      <a href="#" class="btn-cta-ghost">Schedule a Demo</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="footer-brand-logo">
+        <div class="logo-mark"></div>
+        Elara
+      </div>
+      <p>The intelligence platform for teams who want to move faster, decide smarter, and grow with confidence.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Product</h5>
+      <ul>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Integrations</a></li>
+        <li><a href="#">Changelog</a></li>
+        <li><a href="#">Roadmap</a></li>
+        <li><a href="#">Status</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Company</h5>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Press</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Legal</h5>
+      <ul>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Service</a></li>
+        <li><a href="#">Cookie Policy</a></li>
+        <li><a href="#">Security</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Elara Technologies, Inc. All rights reserved.</p>
+    <div class="footer-socials">
+      <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+      <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+      <a href="#" class="social-link" aria-label="GitHub">
+        <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.11.82-.26.82-.58v-2.03c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02.005 2.04.138 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Nav scroll effect
+  const nav = document.getElementById('mainNav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 20);
+  });
+
+  // Mobile nav
+  const hamburgerBtn = document.getElementById('hamburgerBtn');
+  const mobileNav = document.getElementById('mobileNav');
+  const mobileNavClose = document.getElementById('mobileNavClose');
+  hamburgerBtn.addEventListener('click', () => mobileNav.classList.add('open'));
+  mobileNavClose.addEventListener('click', () => mobileNav.classList.remove('open'));
+  document.querySelectorAll('.mob-link').forEach(l => l.addEventListener('click', () => mobileNav.classList.remove('open')));
+
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  revealEls.forEach(el => observer.observe(el));
+
+  // Pricing toggle
+  const toggleMonthly = document.getElementById('toggleMonthly');
+  const toggleAnnual = document.getElementById('toggleAnnual');
+  const priceVals = document.querySelectorAll('.price-val');
+
+  toggleMonthly.addEventListener('click', () => {
+    toggleMonthly.classList.add('active');
+    toggleAnnual.classList.remove('active');
+    priceVals.forEach(el => { el.textContent = el.dataset.monthly; });
+  });
+  toggleAnnual.addEventListener('click', () => {
+    toggleAnnual.classList.add('active');
+    toggleMonthly.classList.remove('active');
+    priceVals.forEach(el => { el.textContent = el.dataset.annual; });
+  });
+</script>
+</body>
+</html>
